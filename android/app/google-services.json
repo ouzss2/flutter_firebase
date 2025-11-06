@@ -1,0 +1,94 @@
+{
+  "project_info": {
+    "project_number": "865856561883",
+    "firebase_url": "https://ouzzo-f0acc-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "ouzzo-f0acc",
+    "storage_bucket": "ouzzo-f0acc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865856561883:android:5a0ed9f4f2cd296c8b62fe",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebqse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865856561883-ncgbhhv4t9vdp2l8b25i4chjr85lcs2q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkoebf1guLj7vPXFd-Bk-yb3MdYaTCoag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865856561883-ncgbhhv4t9vdp2l8b25i4chjr85lcs2q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865856561883:android:fa36d63586e0472d8b62fe",
+        "android_client_info": {
+          "package_name": "com.giftymeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865856561883-dd0t72fl3hlg6klqidsu9gdnt71aload.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.giftymeapp",
+            "certificate_hash": "ff739a934e4bac698b8540e820a9266aa43bb4ae"
+          }
+        },
+        {
+          "client_id": "865856561883-eip9h9ii0m5g5gukt0mfpriht475mqoe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.giftymeapp",
+            "certificate_hash": "f81514c0d46f82add6db75c7910d359682dde9dc"
+          }
+        },
+        {
+          "client_id": "865856561883-pgthn164ji0etokmdrg7o4kc8q8dpgpd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.giftymeapp",
+            "certificate_hash": "d2b8b0c961bccc667767bdd378f268a18cf70cbd"
+          }
+        },
+        {
+          "client_id": "865856561883-ncgbhhv4t9vdp2l8b25i4chjr85lcs2q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkoebf1guLj7vPXFd-Bk-yb3MdYaTCoag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865856561883-ncgbhhv4t9vdp2l8b25i4chjr85lcs2q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-3707246791313327~7846391114"
+    }
+  ],
+  "configuration_version": "1"
+}
